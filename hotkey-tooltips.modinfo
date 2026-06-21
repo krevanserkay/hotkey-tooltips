@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="hotkey-tooltips" version="10000"
+    xmlns="ModInfo">
+    <Properties>
+        <Name>Hotkey Tooltips</Name>
+        <Version>1.0.0</Version>
+        <Description>Shows the currently-assigned keyboard shortcut inside the tooltip of buttons that have one (unit actions like Alert/Sleep/Fortify, and menu buttons like the Tech/Civic tree). The key is read live from your bindings, so it always reflects what you have set.</Description>
+        <Authors>krevan</Authors>
+        <Package>Mod</Package>
+        <AffectsSavedGames>0</AffectsSavedGames>
+    </Properties>
+    <Dependencies>
+        <Mod id="base-standard" title="Base Standard" />
+    </Dependencies>
+    <ActionCriteria>
+        <Criteria id="always">
+            <AlwaysMet/>
+        </Criteria>
+    </ActionCriteria>
+    <ActionGroups>
+        <ActionGroup id="hotkey-tooltips-game" scope="game" criteria="always">
+            <Properties>
+                <LoadOrder>1000</LoadOrder>
+            </Properties>
+            <Actions>
+                <UIScripts>
+                    <Item>ui/hotkey-tooltips.js</Item>
+                </UIScripts>
+            </Actions>
+        </ActionGroup>
+    </ActionGroups>
+</Mod>
