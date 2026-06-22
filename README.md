@@ -22,6 +22,13 @@ For example, hovering the **Alert** unit action shows:
   Attack, Skip Turn, Sleep, Heal, Fortify, Alert, and Auto-Explore.
 - **Menu buttons.** Covers the sub-system dock buttons: Tech tree, Civic tree,
   Traditions, Resource Allocation, Great Works, Religion, Advisors, and Legacies.
+  Several of these (Tech, Civic, Traditions) replace their tooltip with live
+  progress text and show no title — for those a **"Title (Key)"** line is added
+  above the existing content, so you keep the research/progress info *and* see
+  the shortcut. For example, hovering the Tech tree button shows:
+
+  > **Technology (T)**
+  > Researching Pottery — 3 turns left.
 - **No noise.** Buttons whose action has no keyboard binding (e.g. Delete) are
   left untouched — there's simply nothing to show.
 
